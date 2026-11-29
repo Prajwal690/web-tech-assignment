@@ -3,41 +3,90 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Personal Website</title>
+    <title>Prajwal S Huchchanagoudra | Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="brand"><span class="brand-badge">PSH</span> Prajwal S. H.</a>
+            <div class="nav-menu">
+                <a href="index.html" class="nav-link active">Home</a>
+                <a href="resume.html" class="nav-link">Resume</a>
+                <a href="biodata.html" class="nav-link">Bio-data</a>
+            </div>
+        </div>
+    </nav>
 
-<header>
-    <h1>My Personal Website</h1>
-    <p>Welcome to my Resume and Bio-data</p>
-</header>
+    <main class="page-wrapper">
+        <div class="content-card">
+            <div class="hero-header">
+                <div class="profile-meta">
+                    <div class="avatar-ring">
+                        <div class="avatar-inner">PSH</div>
+                        <span class="status-indicator"></span>
+                    </div>
+                    <div>
+                        <div class="badge-pill"><span class="pulse-dot"></span> Computer Science &amp; Engineering</div>
+                        <h1 class="hero-name">Prajwal S Huchchanagoudra</h1>
+                        <p class="hero-tagline">Aspiring Software Engineer &bull; Hubballi, Karnataka, India</p>
+                    </div>
+                </div>
+                <div class="hero-cta-group">
+                    <a href="resume.html" class="btn btn-primary">View Resume</a>
+                    <a href="biodata.html" class="btn btn-secondary">View Bio-data</a>
+                </div>
+            </div>
 
-<nav>
-    <a href="index.html">Home</a>
-    <a href="resume.html">Resume</a>
-    <a href="biodata.html">Bio-data</a>
-</nav>
+            <div class="summary-box">
+                <p>Welcome to my academic portal. I am a Computer Science &amp; Engineering undergraduate enthusiastic about <strong>computer vision</strong>, <strong>AI-driven solutions</strong>, and <strong>web development</strong>, along with creative pursuits like <strong>video editing</strong> and competitive <strong>gaming</strong>.</p>
+            </div>
 
-<section class="home">
-    <h2>Welcome</h2>
+            <div class="metrics-grid">
+                <div class="metric-item"><span class="metric-number">7.6</span><span class="metric-label">Engineering CGPA</span></div>
+                <div class="metric-item"><span class="metric-number">83%</span><span class="metric-label">PUC Science Result</span></div>
+                <div class="metric-item"><span class="metric-number">80%</span><span class="metric-label">CBSE Class X Result</span></div>
+                <div class="metric-item"><span class="metric-number">2+</span><span class="metric-label">Core Projects</span></div>
+            </div>
 
-    <h3>Hello! I am Prajwal Huchchanagoudra</h3>
+            <div class="action-banner">
+                <div>
+                    <h4>Want to know more about my vision?</h4>
+                    <p>Click below for a quick intro and contact summary.</p>
+                </div>
+                <button class="btn btn-accent" onclick="welcomeMessage()">Quick Introduction</button>
+            </div>
 
-    <p>
-        Welcome to my personal website. This website contains
-        my resume and bio-data.
-    </p>
+            <div class="section-heading"><span class="heading-accent"></span> Featured Highlights &amp; Projects</div>
+            <div class="projects-preview-grid">
+                <div class="project-preview-card">
+                    <span class="card-tag">Computer Vision &bull; Security</span>
+                    <h4>Air Gesture Authentication</h4>
+                    <p>Touchless biometric verification system using computer vision to authenticate users through custom hand gestures.</p>
+                    <div class="tech-chips"><span>Python</span><span>OpenCV</span><span>MediaPipe</span><span>Biometrics</span></div>
+                </div>
+                <div class="project-preview-card">
+                    <span class="card-tag">Artificial Intelligence &bull; NLP</span>
+                    <h4>Job &amp; Internship Assistant Chatbot</h4>
+                    <p>Conversational assistant designed to recommend internships, assess candidate skills, and simplify student career discovery.</p>
+                    <div class="tech-chips"><span>Python</span><span>NLP</span><span>Web APIs</span><span>JavaScript</span></div>
+                </div>
+            </div>
 
-    <button onclick="welcomeMessage()">Click Here</button>
-</section>
+            <div class="section-heading" style="margin-top:28px;"><span class="heading-accent"></span> Core Passions</div>
+            <div class="hobbies-row">
+                <div class="hobby-badge"><span class="hobby-icon">&#128187;</span><div><strong>Coding</strong><small>Problem Solving</small></div></div>
+                <div class="hobby-badge"><span class="hobby-icon">&#127916;</span><div><strong>Video Editing</strong><small>Visual Media &amp; Storytelling</small></div></div>
+                <div class="hobby-badge"><span class="hobby-icon">&#127918;</span><div><strong>Gaming</strong><small>Focus &amp; Strategic Play</small></div></div>
+            </div>
+        </div>
+    </main>
 
-<footer>
-    <p>&copy; 2026 Prajwal Huchchanagoudra</p>
-</footer>
-
-<script src="script.js"></script>
-
+    <footer class="site-footer">
+        <p>&copy; 2026 Prajwal S Huchchanagoudra &bull; Hubballi, Karnataka, India</p>
+        <p class="footer-sub">Web Technology Assignment Submission</p>
+    </footer>
+    <script src="script.js"></script>
 </body>
 </html>
