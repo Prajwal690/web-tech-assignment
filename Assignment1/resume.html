@@ -3,110 +3,109 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Resume</title>
+    <title>Resume | Prajwal S Huchchanagoudra</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="brand"><span class="brand-badge">PSH</span> Prajwal S. H.</a>
+            <div class="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="resume.html" class="nav-link active">Resume</a>
+                <a href="biodata.html" class="nav-link">Bio-data</a>
+            </div>
+        </div>
+    </nav>
 
-<header>
-    <h1>My Resume</h1>
-</header>
+    <main class="page-wrapper">
+        <div class="content-card">
+            <div class="resume-header">
+                <div>
+                    <h1 class="candidate-name">Prajwal S Huchchanagoudra</h1>
+                    <p class="candidate-headline">Computer Science &amp; Engineering Undergraduate &bull; Hubballi, Karnataka</p>
+                </div>
+                <button class="btn btn-secondary btn-sm" onclick="window.print()">Print / Download PDF</button>
+            </div>
 
-<nav>
-    <a href="index.html">Home</a>
-    <a href="resume.html">Resume</a>
-    <a href="biodata.html">Bio-data</a>
-</nav>
+            <div class="contact-strip">
+                <span class="contact-pill">&#128205; Hubballi, Karnataka, India</span>
+                <span class="contact-pill">&#9993; <a href="mailto:prajwal.sh@gmail.com">prajwal.sh@gmail.com</a></span>
+                <span class="contact-pill">&#9742; <a href="tel:+919876543210">+91 98765 43210</a></span>
+            </div>
 
-<div class="container">
+            <section class="resume-section">
+                <h2 class="section-heading"><span class="heading-accent"></span> Career Objective</h2>
+                <div class="objective-card">
+                    <p>Computer Science and Engineering student with strong fundamentals in programming, computer vision, and web technologies. Seeking a challenging role to leverage my technical skills and project experience in delivering impactful software solutions.</p>
+                </div>
+            </section>
 
-    <h2>Personal Information</h2>
+            <section class="resume-section">
+                <h2 class="section-heading"><span class="heading-accent"></span> Educational Qualification</h2>
+                <div class="table-responsive">
+                    <table class="academic-table">
+                        <thead>
+                            <tr><th>Qualification</th><th>Institution</th><th>Year</th><th>Score</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td><strong>B.E. (Computer Science &amp; Engineering)</strong></td><td>Engineering College, Hubballi</td><td>2022 &ndash; 2026</td><td><span class="badge badge-success">7.6 CGPA</span></td></tr>
+                            <tr><td><strong>PUC (Science - PCMB)</strong></td><td>Sanmarg PU Science College, Gadag</td><td>2020 &ndash; 2022</td><td><span class="badge badge-primary">83%</span></td></tr>
+                            <tr><td><strong>Class X (CBSE)</strong></td><td>Gurubasava English Medium CBSE School, Gadag</td><td>2020</td><td><span class="badge badge-primary">80%</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
 
-    <p><b>Name:</b> Prajwal Huchchanagoudra</p>
-    <p><b>Email:</b> prajvalsh@gmail.com</p>
-    <p><b>Phone:</b> 7795057840</p>
-    <p><b>Address:</b> Gadag, Karnataka</p>
+            <section class="resume-section">
+                <h2 class="section-heading"><span class="heading-accent"></span> Technical Skills</h2>
+                <div class="skills-card-grid">
+                    <div class="skill-category"><h4>Languages</h4><div class="tags-cluster"><span class="tag">Python</span><span class="tag">C</span><span class="tag">C++</span><span class="tag">JavaScript</span><span class="tag">SQL</span></div></div>
+                    <div class="skill-category"><h4>Web &amp; Frameworks</h4><div class="tags-cluster"><span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">Responsive UI</span><span class="tag">REST APIs</span></div></div>
+                    <div class="skill-category"><h4>AI &amp; Computer Vision</h4><div class="tags-cluster"><span class="tag">OpenCV</span><span class="tag">MediaPipe</span><span class="tag">Chatbots</span><span class="tag">NLP Basics</span></div></div>
+                    <div class="skill-category"><h4>Tools &amp; Creative</h4><div class="tags-cluster"><span class="tag">Git &amp; GitHub</span><span class="tag">VS Code</span><span class="tag">Blender</span><span class="tag">Video Editing</span></div></div>
+                </div>
+            </section>
 
-    <h2>Career Objective</h2>
+            <section class="resume-section">
+                <h2 class="section-heading"><span class="heading-accent"></span> Key Projects</h2>
+                <div class="projects-list">
+                    <div class="resume-project-item">
+                        <div class="project-header-row"><h3 class="project-title">1. Air Gesture Authentication</h3><span class="project-badge">Computer Vision</span></div>
+                        <p class="project-summary">Contactless biometric authentication using real-time hand gesture recognition.</p>
+                        <ul class="bullet-list">
+                            <li>Implemented hand landmark detection using OpenCV and MediaPipe to map spatial coordinates.</li>
+                            <li>Engineered dynamic gesture passcodes for hygienic, passwordless authentication.</li>
+                        </ul>
+                        <div class="project-stack"><strong>Stack:</strong> Python, OpenCV, MediaPipe, Computer Vision</div>
+                    </div>
+                    <div class="resume-project-item">
+                        <div class="project-header-row"><h3 class="project-title">2. Job &amp; Internship Assistant Chatbot</h3><span class="project-badge">AI Assistant</span></div>
+                        <p class="project-summary">Interactive conversational agent assisting students with career opportunities and skill mapping.</p>
+                        <ul class="bullet-list">
+                            <li>Developed conversational dialog flows to assess skills and match students with target internships.</li>
+                            <li>Implemented intelligent filtering and preparation guidance for early-career roles.</li>
+                        </ul>
+                        <div class="project-stack"><strong>Stack:</strong> Python, NLP, Web APIs, JavaScript</div>
+                    </div>
+                </div>
+            </section>
 
-    <p>
-        To obtain a challenging position where I can use my technical
-        knowledge and skills to contribute to the growth of the organization
-        and develop my professional career.
-    </p>
+            <section class="resume-section">
+                <h2 class="section-heading"><span class="heading-accent"></span> Hobbies &amp; Interests</h2>
+                <div class="hobbies-cards-wrap">
+                    <div class="hobby-detail-card"><span class="hobby-icon">&#127916;</span><div class="hobby-info"><strong>Video Editing</strong><span>Pacing, transitions, and digital video creation.</span></div></div>
+                    <div class="hobby-detail-card"><span class="hobby-icon">&#128187;</span><div class="hobby-info"><strong>Coding</strong><span>Problem solving and exploratory prototyping.</span></div></div>
+                    <div class="hobby-detail-card"><span class="hobby-icon">&#127918;</span><div class="hobby-info"><strong>Gaming</strong><span>Strategic gameplay, fast reflexes, and coordination.</span></div></div>
+                </div>
+            </section>
+        </div>
+    </main>
 
-    <h2>Educational Qualification</h2>
-
-    <table>
-        <tr>
-            <th>Qualification</th>
-            <th>Institution</th>
-            <th>Year</th>
-            <th>Percentage</th>
-        </tr>
-
-        <tr>
-            <td>B.E.</td>
-            <td>Jain College of Engineering and Technology</td>
-            <td>2026</td>
-            <td>85%</td>
-        </tr>
-
-        <tr>
-            <td>PUC</td>
-            <td>Sanamarg PU Science College</td>
-            <td>2022</td>
-            <td>90%</td>
-        </tr>
-
-        <tr>
-            <td>SSLC</td>
-            <td>Guru Basava English Medium </td>
-            <td>2020</td>
-            <td>92%</td>
-        </tr>
-    </table>
-
-    <h2>Technical Skills</h2>
-
-    <ul>
-        <li>C Programming</li>
-        <li>HTML and CSS</li>
-        <li>JavaScript</li>
-        <li>Python</li>
-        <li>Database Management</li>
-    </ul>
-
-    <h2>Projects</h2>
-
-    <ul>
-        <li>Air Gesture Authentication System</li>
-        <li>Job and Internship Safety Assistant</li>
-        <li>Whatsapp Chatbot</li>
-    </ul>
-
-    <h2>Achievements</h2>
-
-    <ul>
-        <li>Participated in Technical Quiz</li>
-        <li>Completed Web Development Workshop</li>
-        <li>Participated in Coding Competition</li>
-    </ul>
-
-    <h2>Hobbies</h2>
-
-    <ul>
-        <li>Video Editing</li>
-        <li>Programming</li>
-        <li>Listening to Music</li>
-    </ul>
-
-</div>
-
-<footer>
-    <p>&copy; 2026 Prajwal Huchchanagoudra</p>
-</footer>
-
+    <footer class="site-footer">
+        <p>&copy; 2026 Prajwal S Huchchanagoudra &bull; Hubballi, Karnataka, India</p>
+    </footer>
+    <script src="script.js"></script>
 </body>
 </html>
